@@ -1,0 +1,6 @@
+{
+  "name": "Luminous Prairie Reiki",
+  "description": "A circa-1905 inspired Reiki healer site with a subtle futuristic AI aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
